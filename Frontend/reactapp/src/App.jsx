@@ -250,18 +250,20 @@
 // export default ApiTester;
 
 
-import Home from './components/Home'
-import About from './components/About.jsx'
-import ApiTester from './components/ApiTester.jsx'
+//import Home from './Components/home.jsx'
+//import ApiTester from './Components/ApiTester.jsx'
+import Signup from "./Components/Signup.jsx";
+import User from "./Components/User.jsx";
 
 function App() {
-  
-
   return (
-    <>
-      <ApiTester/>
-    </>
-  )
+    <div>
+      <h1>My User App</h1>
+
+      <Signup />
+      <User />
+    </div>
+  );
 }
 
-export default App
+export default App;
